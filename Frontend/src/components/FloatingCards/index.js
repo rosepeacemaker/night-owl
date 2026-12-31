@@ -1,1 +1,1 @@
-export { default } from './OwlScene';
+export { default } from './FloatingCards';

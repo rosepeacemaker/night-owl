@@ -1,5 +1,4 @@
 
-import React from "react";
 
 const Home = () => {
   return (
@@ -80,59 +79,69 @@ const Home = () => {
 
         </div>
 
-        {/* Right Side - Temporary Book Illustration */}
-        <div className="flex items-center justify-center py-8">
+        
+{/* Right Side - Realistic Vintage Book */}
+<div className="flex items-center justify-center py-12 perspective-[1200px]">
 
-          <div className="book-shadow relative w-full max-w-[440px]">
+  <div className="relative w-full max-w-[460px] rotate-[-3deg] transition-transform duration-700 hover:rotate-0">
 
-            {/* Book */}
-            <div className="relative mx-auto flex aspect-[1.35/1] w-[90%] items-center">
+    {/* Leather Cover */}
+    <div className="absolute -inset-4 rounded-[18px] border border-[#A98758] bg-[#302018] shadow-[0_35px_60px_rgba(0,0,0,0.6)]" />
 
-              {/* Left Pages */}
-              <div className="book-pages relative h-[90%] flex-1 rounded-l-md border-r-2 border-[#B49A74] shadow-inner">
+    {/* Book Body */}
+    <div className="relative flex aspect-[1.4/1] w-full rounded-[8px] bg-[#49372D] p-[9px] shadow-2xl">
 
-                <div className="absolute inset-5 border border-[#B49A74]/60 p-3">
-                  <div className="flex h-full flex-col items-center justify-center text-center text-[#60432F]">
-                    <span className="text-2xl">✦</span>
-                    <p className="mt-4 text-xs tracking-[0.2em]">CHAPTER I</p>
-                    <p className="mt-4 text-2xl italic">The Beginning</p>
-                    <div className="mt-5 h-px w-12 bg-[#80644B]" />
-                  </div>
-                </div>
+      {/* Pages */}
+      <div className="relative flex h-full w-full overflow-hidden rounded-[4px]">
 
-              </div>
+        {/* Left Page */}
+        <div className="book-pages relative flex-1 rounded-l-[50%_8px] border-r border-[#B49A74] shadow-[inset_-12px_0_18px_rgba(80,50,30,0.2)]">
 
-              {/* Right Pages */}
-              <div className="book-pages relative h-[90%] flex-1 rounded-r-md shadow-inner">
-
-                <div className="absolute inset-5 border border-[#B49A74]/60 p-3">
-                  <div className="flex h-full flex-col items-center justify-center text-center text-[#60432F]">
-                    <span className="text-3xl">❧</span>
-                    <p className="mt-4 text-xs tracking-[0.2em]">A NEW WORLD</p>
-                    <p className="mt-3 text-sm italic leading-6">
-                      Every story begins with a single page...
-                    </p>
-                    <span className="mt-5 text-xl">✦</span>
-                  </div>
-                </div>
-
-              </div>
-
-              {/* Book Spine */}
-              <div className="absolute left-1/2 top-[5%] h-[90%] w-[8px] -translate-x-1/2 rounded-full bg-[#80644B] shadow-lg" />
-
+          <div className="absolute inset-5 border border-[#B49A74]/60">
+            <div className="flex h-full flex-col items-center justify-center text-center text-[#60432F]">
+              <span className="text-3xl">✦</span>
+              <p className="mt-5 text-xs tracking-[0.25em]">CHAPTER I</p>
+              <p className="mt-4 text-2xl italic">The Beginning</p>
+              <div className="mt-5 h-px w-12 bg-[#80644B]" />
             </div>
-
-            {/* Book Cover */}
-            <div className="book-cover absolute -inset-3 -z-10 rounded-lg border-2 border-[#C2A77D]/50 shadow-2xl" />
-
-            <p className="mt-7 text-center text-xs tracking-[0.4em] text-[#C2A77D]">
-              OPEN YOUR IMAGINATION
-            </p>
-
           </div>
 
         </div>
+
+        {/* Rounded Spine */}
+        <div className="relative z-10 w-[15px] rounded-full bg-gradient-to-r from-[#80644B] via-[#C2A77D] to-[#49372D] shadow-xl" />
+
+        {/* Right Page */}
+        <div className="book-pages relative flex-1 rounded-r-[8px_50%] shadow-[inset_12px_0_18px_rgba(80,50,30,0.2)]">
+
+          <div className="absolute inset-5 border border-[#B49A74]/60">
+            <div className="flex h-full flex-col items-center justify-center px-3 text-center text-[#60432F]">
+              <span className="text-3xl">❧</span>
+              <p className="mt-5 text-xs tracking-[0.2em]">A NEW WORLD</p>
+              <p className="mt-4 text-sm italic leading-6">
+                Every story begins with a single page...
+              </p>
+              <span className="mt-5 text-xl">✦</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    {/* Visible Layered Paper Edges */}
+    <div className="absolute -bottom-[13px] left-4 right-4 -z-10 h-5 rounded-b-xl border-b-[5px] border-[#BDA783] bg-[#D7C6A7] shadow-lg" />
+
+    {/* Cover Detail */}
+    <div className="pointer-events-none absolute -inset-1 rounded-xl border border-[#C2A77D]/40" />
+
+    <p className="mt-10 text-center text-xs tracking-[0.4em] text-[#C2A77D]">
+      OPEN YOUR IMAGINATION
+    </p>
+
+  </div>
+</div>
+
 
       </section>
 

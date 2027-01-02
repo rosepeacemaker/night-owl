@@ -6,17 +6,19 @@ const blogData = [
     title: "The Future of Web Development",
     date: "January 2027",
     description:
-      "Discover how modern web technologies are changing the way we build and experience the digital world.",
+      "The digital world is evolving every day. Discover how modern technologies, creative thinking and innovative tools are shaping the future of the web.",
     image: "💻",
+    readTime: "5 min read",
   },
   {
     id: 2,
-    category: "Coding",
+    category: "Developer Stories",
     title: "A Developer's Journey",
     date: "January 2027",
     description:
-      "Every great developer starts somewhere. Explore the journey of learning, building, failing and growing.",
+      "Behind every successful developer is a story of curiosity, challenges, countless mistakes and the courage to keep learning.",
     image: "⌨️",
+    readTime: "4 min read",
   },
   {
     id: 3,
@@ -24,8 +26,9 @@ const blogData = [
     title: "Where Creativity Meets Technology",
     date: "January 2027",
     description:
-      "A little imagination can turn an ordinary idea into something extraordinary.",
+      "Beautiful things happen when imagination meets technology. Explore the art of turning simple ideas into extraordinary experiences.",
     image: "✦",
+    readTime: "6 min read",
   },
   {
     id: 4,
@@ -33,8 +36,9 @@ const blogData = [
     title: "The Beauty of Slow Living",
     date: "January 2027",
     description:
-      "Finding inspiration in quiet moments, books, creativity and everyday life.",
+      "Sometimes the most meaningful inspiration comes from quiet moments, handwritten notes, old books and the beauty of everyday life.",
     image: "☕",
+    readTime: "3 min read",
   },
 ];
 

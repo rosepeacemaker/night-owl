@@ -66,34 +66,53 @@ const Book = () => {
           </div>
         </div>
 
-        {/* Blog Pages */}
-        {blogData.map((blog, index) => (
-          <div className="book-page" key={blog.id}>
-            <div className="page-content">
-              <span className="page-number">
-                {String(index + 3).padStart(2, "0")}
-              </span>
+       
+{/* Blog Pages */}
+{blogData.map((blog, index) => (
+  <div className="book-page blog-page" key={blog.id}>
+    <div className="page-content blog-content">
 
-              <p className="page-category">
-                {blog.category}
-              </p>
+      <div className="blog-topline">
+        <span>NIGHT OWL JOURNAL</span>
+        <span>{String(index + 3).padStart(2, "0")}</span>
+      </div>
 
-              <div className="blog-illustration">
-                {blog.image}
-              </div>
+      <div className="blog-category">
+        {blog.category}
+      </div>
 
-              <h2>{blog.title}</h2>
+      <div className="blog-artwork">
+        <span>{blog.image}</span>
+        <div className="artwork-caption">
+          A STORY WORTH READING
+        </div>
+      </div>
 
-              <small className="blog-date">
-                {blog.date}
-              </small>
+      <h2 className="blog-title">
+        {blog.title}
+      </h2>
 
-              <p>{blog.description}</p>
+      <div className="blog-meta">
+        <span>{blog.date}</span>
+        <span>·</span>
+        <span>{blog.readTime}</span>
+      </div>
 
-              <p className="page-ornament">❧</p>
-            </div>
-          </div>
-        ))}
+      <div className="blog-separator">✦</div>
+
+      <p className="blog-description">
+        {blog.description}
+      </p>
+
+      <div className="blog-bottom">
+        <span>THE NIGHT OWL COLLECTION</span>
+        <span>❧</span>
+      </div>
+
+    </div>
+  </div>
+))}
+
 
         {/* Back Cover */}
         <div className="book-page book-cover-page">

@@ -3,10 +3,18 @@
 
 :root {
   font-family: Georgia, "Times New Roman", serif;
-  color: #e9dcc5;
-  background: #211b19;
+  color: #191716;
+  background: #F5EFE5;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+
+  /* Night Owl Color Palette */
+  --color-cream: #F5EFE5;
+  --color-sand: #E5D8C7;
+  --color-ink: #191716;
+  --color-espresso: #33251F;
+  --color-terracotta: #B9785D;
+  --color-gold: #B49A70;
 }
 
 * {
@@ -21,6 +29,7 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  background: #F5EFE5;
 }
 
 button,
@@ -34,25 +43,48 @@ a {
 }
 
 ::selection {
-  background: #c2a77d;
-  color: #211b19;
+  background: #B9785D;
+  color: #F5EFE5;
 }
 
+/* Main Background */
 .vintage-background {
   background:
-    radial-gradient(ellipse at 75% 40%, rgba(128, 100, 75, 0.23), transparent 42%),
-    radial-gradient(ellipse at 15% 85%, rgba(73, 55, 45, 0.5), transparent 40%),
-    linear-gradient(135deg, #211b19 0%, #30231e 48%, #211b19 100%);
+    radial-gradient(
+      ellipse at 80% 35%,
+      rgba(185, 120, 93, 0.13),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 10% 90%,
+      rgba(180, 154, 112, 0.15),
+      transparent 38%
+    ),
+    linear-gradient(
+      135deg,
+      #F5EFE5 0%,
+      #EFE5D8 55%,
+      #F5EFE5 100%
+    );
 }
 
+/* Book Styling */
 .book-shadow {
-  filter: drop-shadow(20px 28px 22px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(20px 28px 22px rgba(25, 23, 22, 0.28));
 }
 
 .book-cover {
   background:
-    linear-gradient(110deg, rgba(255,255,255,.08), transparent 30%),
-    linear-gradient(145deg, #60432f, #302018 75%);
+    linear-gradient(
+      110deg,
+      rgba(255, 255, 255, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #49352B,
+      #191716 85%
+    );
 }
 
 .book-pages {
@@ -61,11 +93,11 @@ a {
       0deg,
       transparent,
       transparent 27px,
-      rgba(91, 64, 43, 0.12) 28px
+      rgba(73, 53, 43, 0.10) 28px
     ),
-    #e9dcc5;
+    #F5EFE5;
 }
 
 .gold-border {
-  border: 1px solid rgba(194, 167, 125, 0.55);
+  border: 1px solid rgba(180, 154, 112, 0.65);
 }

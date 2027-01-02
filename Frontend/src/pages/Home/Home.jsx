@@ -1,4 +1,4 @@
-
+import Book from "../../components/Book/Book.jsx";
 
 const Home = () => {
   return (

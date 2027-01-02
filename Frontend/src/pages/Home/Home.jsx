@@ -2,26 +2,26 @@ import Book from "../../components/Book/Book.jsx";
 
 const Home = () => {
   return (
-    <main className="vintage-background min-h-screen overflow-hidden text-[#E9DCC5]">
+    <main className="vintage-background min-h-screen overflow-hidden text-[#191716]">
 
       {/* Navigation */}
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-7 lg:px-12">
 
         <a href="#" className="flex items-center gap-3">
-          <span className="text-3xl text-[#C2A77D]">✦</span>
-          <span className="text-2xl font-bold tracking-[0.18em]">
+          <span className="text-3xl text-[#B9785D]">✦</span>
+          <span className="text-2xl font-bold tracking-[0.18em] text-[#191716]">
             NIGHT OWL
           </span>
         </a>
 
-        <div className="hidden items-center gap-10 text-sm tracking-widest text-[#C2A77D] md:flex">
-          <a href="#home" className="transition hover:text-white">HOME</a>
-          <a href="#about" className="transition hover:text-white">ABOUT</a>
-          <a href="#stories" className="transition hover:text-white">STORIES</a>
-          <a href="#contact" className="transition hover:text-white">CONTACT</a>
+        <div className="hidden items-center gap-10 text-sm tracking-widest text-[#33251F] md:flex">
+          <a href="#home" className="transition hover:text-[#B9785D]">HOME</a>
+          <a href="#about" className="transition hover:text-[#B9785D]">ABOUT</a>
+          <a href="#stories" className="transition hover:text-[#B9785D]">STORIES</a>
+          <a href="#contact" className="transition hover:text-[#B9785D]">CONTACT</a>
         </div>
 
-        <button className="rounded-full border border-[#80644B] px-5 py-2 text-sm tracking-wider transition hover:bg-[#80644B]">
+        <button className="rounded-full border border-[#33251F] px-5 py-2 text-sm tracking-wider text-[#191716] transition hover:bg-[#191716] hover:text-[#F5EFE5]">
           EXPLORE
         </button>
 
@@ -36,21 +36,21 @@ const Home = () => {
         {/* Left Content */}
         <div className="relative z-10">
 
-          <p className="mb-6 text-xs uppercase tracking-[0.45em] text-[#C2A77D]">
+          <p className="mb-6 text-xs uppercase tracking-[0.45em] text-[#B9785D]">
             A world beyond the pages
           </p>
 
-          <h1 className="max-w-xl text-6xl leading-[1.08] md:text-7xl lg:text-8xl">
+          <h1 className="max-w-xl text-6xl leading-[1.08] text-[#191716] md:text-7xl lg:text-8xl">
             Where
-            <span className="block italic text-[#C2A77D]">
+            <span className="block italic text-[#B9785D]">
               Stories
             </span>
             Come Alive.
           </h1>
 
-          <div className="my-8 h-px w-24 bg-[#C2A77D]" />
+          <div className="my-8 h-px w-24 bg-[#B49A70]" />
 
-          <p className="max-w-md text-base leading-8 text-[#B9A995] md:text-lg">
+          <p className="max-w-md text-base leading-8 text-[#49352B] md:text-lg">
             Welcome to Night Owl, a quiet corner of the world
             where imagination never sleeps and every page
             holds a new adventure.
@@ -60,12 +60,12 @@ const Home = () => {
 
             <a
               href="#stories"
-              className="gold-border bg-[#80644B] px-8 py-4 text-sm tracking-[0.15em] text-[#F5EBDD] transition duration-300 hover:bg-[#9A7857]"
+              className="border border-[#B9785D] bg-[#B9785D] px-8 py-4 text-sm tracking-[0.15em] text-[#191716] transition duration-300 hover:bg-[#A9654C] hover:text-[#F5EFE5]"
             >
               DISCOVER STORIES
             </a>
 
-            <span className="text-sm italic text-[#C2A77D]">
+            <span className="text-sm italic text-[#80644B]">
               Turn the page. Enter the story.
             </span>
 
@@ -79,17 +79,15 @@ const Home = () => {
 
         </div>
 
-        
-{/* Interactive Blog Book */}
-<div className="flex items-center justify-center py-12">
-  <Book />
-</div>
-
+        {/* Interactive Blog Book */}
+        <div className="flex items-center justify-center py-12">
+          <Book />
+        </div>
 
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-[#80644B]/30 px-6 py-6 text-center text-xs tracking-[0.3em] text-[#80644B]">
+      <footer className="border-t border-[#B49A70]/40 px-6 py-6 text-center text-xs tracking-[0.3em] text-[#33251F]">
         NIGHT OWL © 2027 · A STORY IS WAITING
       </footer>
 

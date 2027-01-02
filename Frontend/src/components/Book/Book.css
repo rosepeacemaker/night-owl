@@ -5,7 +5,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  perspective: 1500px;
+  perspective: 1800px;
+  padding: 20px 0;
 }
 
 .night-owl-book {
@@ -18,12 +19,13 @@
   background: #e9dcc5;
   color: #49372d;
   border: 1px solid #c2a77d;
+  box-shadow: inset 0 0 20px rgba(73, 55, 45, 0.08);
 }
 
 .book-cover-page {
   background:
-    linear-gradient(rgba(255,255,255,.04), transparent),
-    #49372d;
+    linear-gradient(120deg, rgba(255,255,255,.08), transparent 35%),
+    linear-gradient(145deg, #60432f, #302018 75%);
   color: #e9dcc5;
   border: 5px double #c2a77d;
   display: flex;
@@ -69,7 +71,7 @@
 .page-content {
   position: relative;
   height: 100%;
-  padding: 35px 22px;
+  padding: 30px 22px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -132,4 +134,23 @@
   color: #c2a77d;
   font-size: 10px;
   letter-spacing: 4px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .book-container {
+    padding: 10px 0;
+  }
+
+  .book-cover-page h1 {
+    font-size: 32px;
+  }
+
+  .page-content {
+    padding: 20px 14px;
+  }
+
+  .page-content h2 {
+    font-size: 20px;
+  }
 }
